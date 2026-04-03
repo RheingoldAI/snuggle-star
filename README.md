@@ -38,6 +38,11 @@ This is a real, live SaaS product with paying subscribers. It was built entirely
   <img src="docs/sample-illustrations/watercolor-3.webp" width="32%" alt="Watercolor illustration of a child playing with garden creatures" />
 </p>
 
+### Parent Dashboard
+*Manage your child's profile, browse the story archive, and control your subscription -- all in one place.*
+
+![Dashboard](docs/screenshots/dashboard.png)
+
 ### Signup Flow
 *Parents set up their child's profile in two steps -- name, age, interests, and preferred delivery time.*
 
